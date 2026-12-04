@@ -1,0 +1,27 @@
+Notes:
+/* below program creates qubits. the qubits stores quantum information. 
+classical bit is created to store one measurement result */
+
+
+OPENQASM 3.0;  // quantum Assembly language version 3.0 
+include "Stdgates.inc"; //to import the standard quantum gates.
+
+qubit [2] q;  // creates 2 qubits to store quantum information.
+
+bit[2] c;  // create a 2 classical bits. to store the result of qubits, we need to use classical bits.
+
+ 
+Notes:
+/* below program creates qubits. the qubits stores quantum information. 
+classical bit is created to store one measurement result and measure the qubit also. */
+
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+c[0] = measure q[0]; // measure the qubit[0] and store that result in classical bit c[0].
+c[1] = measure q[1]; // measure the qubit[1] and store that result in classical bit c[1].
+
+
+
+
